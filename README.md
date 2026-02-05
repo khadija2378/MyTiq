@@ -36,6 +36,12 @@ Ce projet est une application **full-stack** composée d’un **backend Laravel*
 - Hooks / Context API  
 
 ---
+## 🎬 Démo
+
+<img width="1347" height="647" alt="Captur1" src="https://github.com/user-attachments/assets/ec145a20-d0f3-4cc2-b186-b32de560d425" />
+
+
+---
 
 ## 📐 Conception
 
